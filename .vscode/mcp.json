@@ -1,0 +1,26 @@
+{
+  "servers": {
+    "github": {
+      "command": "npx",
+      "args": [
+        "@modelcontextprotocol/server-github"
+      ],
+      "env": {
+        "GITHUB_TOKEN": ""
+      }
+    },
+     "usersMCP": {
+            "command": "node",
+            "args": [
+                "C:\\asaf\\ai course\\lesson5\\github_mcp\\users\\users.js"
+            ]
+        },
+        "tasksMCP": {
+            "command": "node",
+            "args": [
+                "C:\\asaf\\ai course\\lesson5\\github_mcp\\tasks\\tasks.js"
+            ]
+        },
+        
+  }
+}

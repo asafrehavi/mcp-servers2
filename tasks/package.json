@@ -1,0 +1,24 @@
+{
+  "name": "tasks-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for tasks management",
+  "main": "tasks.js",
+  "type": "module",
+  "scripts": {
+    "start": "node tasks.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.3",
+    "axios": "^1.7.9",
+    "zod": "^3.24.1"
+  },
+  "keywords": [
+    "mcp",
+    "server",
+    "tasks",
+    "jsonplaceholder"
+  ],
+  "author": "",
+  "license": "MIT"
+}
